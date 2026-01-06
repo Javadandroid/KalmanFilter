@@ -1,78 +1,76 @@
 <!-- Template Pack: Kalman Filter (no explanations) -->
 
-<h1 style="color:#00bbf9; margin-bottom:0;">Kalman Filter</h1>
-<p style="color:#9b5de5; margin-top:4px;">[Project tagline / one-liner]</p>
+# ${\color{#00bbf9}\textsf{Kalman\ Filter}}$
 
-<p>
-  <img src="unnamed.png" alt="Kalman Filter" width="720" />
-</p>
+${\color{#9b5de5}\textsf{[Project\ tagline\ /\ one-liner]}}$
+
+![Kalman Filter](unnamed.png)
 
 ---
 
-<h2 style="color:#fee440;">Template 1 — Minimal</h2>
+## ${\color{#fee440}\textsf{Template\ 1\ —\ Minimal}}$
 
-<h3 style="color:#00bbf9;">Problem</h3>
+### ${\color{#00bbf9}\textsf{Problem}}$
 - [Problem statement]
 
-<h3 style="color:#f15bb5;">Model</h3>
+### ${\color{#f15bb5}\textsf{Model}}$
 - State: `[ ... ]`
 - Process: `[ ... ]`
 - Measurement: `[ ... ]`
 
-<h3 style="color:#9b5de5;">Inputs / Outputs</h3>
+### ${\color{#9b5de5}\textsf{Inputs\ /\ Outputs}}$
 - Inputs: `[ ... ]`
 - Outputs: `[ ... ]`
 
-<h3 style="color:#fee440;">Quick Start</h3>
+### ${\color{#fee440}\textsf{Quick\ Start}}$
 ```bash
 # commands go here
 ```
 
 ---
 
-<h2 style="color:#fee440;">Template 2 — Research Notes</h2>
+## ${\color{#fee440}\textsf{Template\ 2\ —\ Research\ Notes}}$
 
-<h3 style="color:#00bbf9;">Assumptions</h3>
+### ${\color{#00bbf9}\textsf{Assumptions}}$
 - [ ... ]
 
-<h3 style="color:#f15bb5;">Parameters</h3>
+### ${\color{#f15bb5}\textsf{Parameters}}$
 | Name | Meaning | Default |
 |---|---|---|
 | `Q` | [ ... ] | [ ... ] |
 | `R` | [ ... ] | [ ... ] |
 | `P0` | [ ... ] | [ ... ] |
 
-<h3 style="color:#9b5de5;">Experiments</h3>
+### ${\color{#9b5de5}\textsf{Experiments}}$
 - [Experiment A] — [metric] — [result]
 - [Experiment B] — [metric] — [result]
 
-<h3 style="color:#fee440;">Results</h3>
+### ${\color{#fee440}\textsf{Results}}$
 | Scenario | RMSE | Notes |
 |---|---:|---|
 | [ ... ] | [ ... ] | [ ... ] |
 
 ---
 
-<h2 style="color:#fee440;">Template 3 — Library / API</h2>
+## ${\color{#fee440}\textsf{Template\ 3\ —\ Library\ /\ API}}$
 
-<h3 style="color:#00bbf9;">Install</h3>
+### ${\color{#00bbf9}\textsf{Install}}$
 ```bash
 # install steps
 ```
 
-<h3 style="color:#f15bb5;">Usage</h3>
+### ${\color{#f15bb5}\textsf{Usage}}$
 ```txt
 # example usage / pseudo
 ```
 
-<h3 style="color:#9b5de5;">Configuration</h3>
+### ${\color{#9b5de5}\textsf{Configuration}}$
 - `dt`: [ ... ]
 - `Q`: [ ... ]
 - `R`: [ ... ]
 - `x0`: [ ... ]
 - `P0`: [ ... ]
 
-<h3 style="color:#fee440;">Roadmap</h3>
+### ${\color{#fee440}\textsf{Roadmap}}$
 - [ ] [ ... ]
 - [ ] [ ... ]
-
